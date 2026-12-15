@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <color name="white">#FFFFFFFF</color>
-    <color name="azul">#1F4E79</color>
-    <color name="sobre_azul">#FFFFFF</color>
-    <color name="azul_contenedor">#D6E6F5</color>
-    <color name="sobre_azul_contenedor">#0B2238</color>
+    <color name="verde">#00703C</color>
+    <color name="sobre_verde">#FFFFFF</color>
+    <color name="verde_contenedor">#D3EFDB</color>
+    <color name="sobre_verde_contenedor">#04260F</color>
     <color name="naranja">#F28C38</color>
-    <color name="superficie">#F7F9FC</color>
-    <color name="sobre_superficie">#181C20</color>
-    <color name="sobre_superficie_variante">#43494F</color>
-    <color name="toolbar_fondo">#1F4E79</color>
+    <color name="superficie">#F7FBF7</color>
+    <color name="sobre_superficie">#181D19</color>
+    <color name="sobre_superficie_variante">#424A43</color>
+    <color name="toolbar_fondo">#00703C</color>
     <color name="toolbar_content">#FFFFFFFF</color>
-    <color name="cabecera_inicio">#163A5C</color>
-    <color name="cabecera_fin">#2F7FB8</color>
+    <color name="cabecera_inicio">#00522B</color>
+    <color name="cabecera_fin">#35A062</color>
 </resources>

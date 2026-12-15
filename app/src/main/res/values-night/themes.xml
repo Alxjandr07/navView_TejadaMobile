@@ -1,12 +1,12 @@
 <resources>
     <style name="Base.Theme.NavView_TejadaMobile" parent="Theme.Material3.DayNight.NoActionBar">
-        <item name="colorPrimary">@color/azul</item>
-        <item name="colorOnPrimary">@color/sobre_azul</item>
-        <item name="colorPrimaryContainer">@color/azul_contenedor</item>
-        <item name="colorOnPrimaryContainer">@color/sobre_azul_contenedor</item>
+        <item name="colorPrimary">@color/verde</item>
+        <item name="colorOnPrimary">@color/sobre_verde</item>
+        <item name="colorPrimaryContainer">@color/verde_contenedor</item>
+        <item name="colorOnPrimaryContainer">@color/sobre_verde_contenedor</item>
         <item name="colorSecondary">@color/naranja</item>
-        <item name="colorSecondaryContainer">@color/azul_contenedor</item>
-        <item name="colorOnSecondaryContainer">@color/sobre_azul_contenedor</item>
+        <item name="colorSecondaryContainer">@color/verde_contenedor</item>
+        <item name="colorOnSecondaryContainer">@color/sobre_verde_contenedor</item>
         <item name="colorSurface">@color/superficie</item>
         <item name="colorOnSurface">@color/sobre_superficie</item>
         <item name="colorOnSurfaceVariant">@color/sobre_superficie_variante</item>

@@ -1,0 +1,29 @@
+<resources>
+    <!-- Material 3 sin ActionBar: la Toolbar está en activity_main -->
+    <style name="Base.Theme.NavView_TejadaMobile" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/azul</item>
+        <item name="colorOnPrimary">@color/sobre_azul</item>
+        <item name="colorPrimaryContainer">@color/azul_contenedor</item>
+        <item name="colorOnPrimaryContainer">@color/sobre_azul_contenedor</item>
+        <item name="colorSecondary">@color/naranja</item>
+        <item name="colorSecondaryContainer">@color/azul_contenedor</item>
+        <item name="colorOnSecondaryContainer">@color/sobre_azul_contenedor</item>
+        <item name="colorSurface">@color/superficie</item>
+        <item name="colorOnSurface">@color/sobre_superficie</item>
+        <item name="colorOnSurfaceVariant">@color/sobre_superficie_variante</item>
+        <item name="android:windowBackground">@color/superficie</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.NavView_TejadaMobile" parent="Base.Theme.NavView_TejadaMobile" />
+
+    <!-- Color de los iconos de la Toolbar -->
+    <style name="ThemeOverlay.Tejada.Toolbar" parent="">
+        <item name="colorControlNormal">@color/toolbar_content</item>
+    </style>
+
+    <style name="TextAppearance.Tejada.Titulo" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">?attr/colorOnPrimaryContainer</item>
+    </style>
+</resources>

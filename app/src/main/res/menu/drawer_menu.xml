@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group
+        android:id="@+id/grupo_principal"
+        android:checkableBehavior="single">
+        <item
+            android:id="@+id/homeFragment"
+            android:icon="@drawable/ic_inicio"
+            android:title="@string/menu_home" />
+        <item
+            android:id="@+id/clientesFragment"
+            android:icon="@drawable/ic_clientes"
+            android:title="@string/menu_clientes" />
+        <item
+            android:id="@+id/productosFragment"
+            android:icon="@drawable/ic_productos"
+            android:title="@string/menu_productos" />
+    </group>
+
+    <!-- Al ser otro grupo, NavigationView dibuja un separador -->
+    <group
+        android:id="@+id/grupo_uteq"
+        android:checkableBehavior="single">
+        <item
+            android:id="@+id/noticiasFragment"
+            android:icon="@drawable/ic_noticias"
+            android:title="@string/menu_noticias" />
+        <item
+            android:id="@+id/revistasFragment"
+            android:icon="@drawable/ic_revistas"
+            android:title="@string/menu_revistas" />
+        <item
+            android:id="@+id/videosFragment"
+            android:icon="@drawable/ic_videos"
+            android:title="@string/menu_videos" />
+        <item
+            android:id="@+id/tiktokFragment"
+            android:icon="@drawable/ic_tiktok"
+            android:title="@string/menu_tiktok" />
+    </group>
+</menu>

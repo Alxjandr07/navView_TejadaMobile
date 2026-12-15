@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">NavView Tejada</string>
+
+    <!-- Cabecera del menú lateral -->
+    <string name="header_nombre">Tejada</string>
+    <string name="header_subtitle">Ingeniería de Software · UTEQ</string>
+    <string name="foto_perfil">Foto de perfil</string>
+    <string name="logo_uteq">Logo de la UTEQ</string>
+
+    <!-- Títulos del menú y de la Toolbar -->
+    <string name="menu_home">Inicio</string>
+    <string name="menu_clientes">Clientes</string>
+    <string name="menu_productos">Productos</string>
+    <string name="menu_noticias">Noticias UTEQ</string>
+    <string name="menu_revistas">Revistas UTEQ</string>
+    <string name="menu_videos">Videos UTEQ</string>
+    <string name="menu_tiktok">TikTok UTEQ</string>
+    <string name="menu_detalle">Detalle del cliente</string>
+
+    <!-- Contenido de las pantallas -->
+    <string name="home_title">¡Bienvenido!</string>
+    <string name="home_desc">Toca el menú ☰ para recorrer las secciones de la aplicación.</string>
+    <string name="clientes_title">Clientes</string>
+    <string name="clientes_desc">Revisa los clientes registrados y entra al detalle de cada uno.</string>
+    <string name="productos_title">Productos</string>
+    <string name="productos_desc">Explora los productos que tenemos disponibles.</string>
+    <string name="noticias_title">Noticias</string>
+    <string name="noticias_desc">Entérate de las novedades y comunicados de la Universidad Técnica Estatal de Quevedo.</string>
+    <string name="revistas_title">Revistas</string>
+    <string name="revistas_desc">Publicaciones académicas y revistas científicas de la UTEQ.</string>
+    <string name="videos_title">Videos</string>
+    <string name="videos_desc">Material audiovisual e institucional de la UTEQ.</string>
+    <string name="tiktok_title">TikTok</string>
+    <string name="tiktok_desc">Clips cortos con lo más reciente de la UTEQ.</string>
+    <string name="detalle_title">Detalle del cliente</string>
+    <string name="detalle_desc">Estás en una pantalla secundaria. Usa la flecha ← de arriba para volver a Clientes.</string>
+
+    <string name="ver_detalles">Ver detalles</string>
+    <string name="action_info">Información</string>
+    <string name="toast_info">NavView · Tejada Mobile</string>
+</resources>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+    <fragment android:id="@+id/homeFragment"
+        android:name="com.example.navview_tejadamobile.HomeFragment"
+        android:label="@string/menu_home" />
+    <fragment android:id="@+id/clientesFragment"
+        android:name="com.example.navview_tejadamobile.ClientesFragment"
+        android:label="@string/menu_clientes">
+        <action android:id="@+id/action_clientes_to_detalle"
+            app:destination="@id/detalleFragment" />
+    </fragment>
+    <fragment android:id="@+id/productosFragment"
+        android:name="com.example.navview_tejadamobile.ProductosFragment"
+        android:label="@string/menu_productos" />
+    <fragment android:id="@+id/noticiasFragment"
+        android:name="com.example.navview_tejadamobile.NoticiasFragment"
+        android:label="@string/menu_noticias" />
+    <fragment android:id="@+id/revistasFragment"
+        android:name="com.example.navview_tejadamobile.RevistasFragment"
+        android:label="@string/menu_revistas" />
+    <fragment android:id="@+id/videosFragment"
+        android:name="com.example.navview_tejadamobile.VideosFragment"
+        android:label="@string/menu_videos" />
+    <fragment android:id="@+id/tiktokFragment"
+        android:name="com.example.navview_tejadamobile.TikTokFragment"
+        android:label="@string/menu_tiktok" />
+    <fragment android:id="@+id/detalleFragment"
+        android:name="com.example.navview_tejadamobile.DetalleFragment"
+        android:label="@string/menu_detalle" />
+</navigation>
